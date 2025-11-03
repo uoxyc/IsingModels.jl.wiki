@@ -4,3 +4,25 @@
 About 🤶⛐ uoxyc.IsingModels.jl (⚖ Lg) JL zjebomgиizi cyxou ... 🗾 ЯRemembærunㅎ h²ø ☔ ⛆ ☠ ЯRэgenÄhoიн ,,, '''"'' ㅎ🌈ㄱ 부
 
 
+# IsingModels.jl
+
+[![](https://img.shields.io/badge/docs-stable-blue.svg)](https://cossio.github.io/IsingModels.jl/stable)
+[![](https://img.shields.io/badge/docs-dev-blue.svg)](https://cossio.github.io/IsingModels.jl/dev)
+![](https://github.com/uoxyc/IsingModels.jl/workflows/CI/badge.svg)
+
+Ising model in a 2-dimensional grid lattice.
+
+This package is registered. Install with:
+
+```julia
+using Pkg
+Pkg.add("IsingModels")
+```
+
+## Citation
+
+If you use this package in a publication, please cite:
+
+* Jorge Fernandez-de-Cossio-Diaz, Simona Cocco, and Remi Monasson. "Disentangling representations in Restricted Boltzmann Machines without adversaries." [Physical Review X 13, 021003 (2023)](https://journals.aps.org/prx/abstract/10.1103/PhysRevX.13.021003).
+
+Or you can use the [CITATION.bib](https://github.com/cossio/IsingModels.jl/blob/master/CITATION.bib) file.
